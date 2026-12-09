@@ -18,6 +18,7 @@ npm run build        # tsc -p tsconfig.build.json -> dist/
 - Keep the package dependency-free: no ffmpeg, no FFT library. A new dependency needs a strong reason.
 - Every behaviour change needs a test in `src/` (synthetic click tracks and known tempos are the usual fixtures). Do not add real copyrighted audio.
 - Keep the public API in the README in sync with `src/` exports and the stated limits under "Notes and limits".
+- Before pushing or opening a PR, score the change with [QC_RUBRIC.md](QC_RUBRIC.md) and paste the filled scorecard into the PR description.
 - Dependency updates arrive through Renovate (`renovate.json`); review and merge them like any other change.
 
 ## Secrets
